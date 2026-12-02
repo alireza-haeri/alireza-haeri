@@ -93,7 +93,7 @@ Learning-focused, experimental and educational projects — open for anyone to r
       <td>
         A modular personal productivity platform with authentication, testing strategy, and production-minded architecture.
         <br/>
-        📦 <a href="https://github.com/alireza-haeri/SamarPlanner">Source code</a> · ⚠️ <strong>Hosted demo temporarily unavailable.</strong>
+        📦 <a href="https://github.com/alireza-haeri/SamarPlanner">Repository</a> · ⚠️ <strong>Hosted demo temporarily unavailable.</strong>
         <br/><br/>
         <img src="https://img.shields.io/badge/Modular_Monolith-512BD4?style=flat-square"/>
         <img src="https://img.shields.io/badge/DDD-512BD4?style=flat-square"/>
