@@ -1,0 +1,5 @@
+# https://alireza-haeri.ir — public portfolio
+User-agent: *
+Allow: /
+
+Sitemap: https://alireza-haeri.ir/sitemap.xml
