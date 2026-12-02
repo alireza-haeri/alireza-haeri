@@ -1002,8 +1002,8 @@ html[lang="fa"] .projects-live .project-content h3 {
   line-height: 1.95;
 }
 
-.projects-live .text-link {
-  margin-top: 18px;
+.projects-live .project-content .text-link {
+  margin-top: 16px;
 }
 
 /* keep the product illustrations inside the shorter live visuals */
@@ -1144,6 +1144,13 @@ html[lang="fa"] .project-content h3 {
   list-style: none;
 }
 
+/* pins the tech tags + action link to the bottom edge of every project card */
+.project-content .tags {
+  margin-top: auto;
+  margin-bottom: 0;
+  padding-top: 21px;
+}
+
 .tags li {
   padding: 4px 9px;
   border: 1px solid color-mix(in srgb, var(--accent) 20%, var(--line));
@@ -1159,7 +1166,7 @@ html[lang="fa"] .project-content h3 {
   display: inline-flex;
   align-items: center;
   gap: 8px;
-  margin-top: auto;
+  margin-top: 18px;
   color: var(--accent);
   font-size: 12px;
   font-weight: 800;
