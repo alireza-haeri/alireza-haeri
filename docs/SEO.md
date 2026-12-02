@@ -43,7 +43,7 @@ The site has **no third-party runtime requests**:
 - The avatar/logo and project illustrations are local SVG/CSS.
 - No GitHub API call blocks or delays rendering.
 
-The small loading bar at the top reflects the actual browser load event and never prevents access to content.
+The branded intro appears only once per browser session. It follows the real page-load lifecycle, has a short minimum duration for a smooth reveal, and always closes within four seconds. It is skipped for reduced-motion users and never runs without JavaScript.
 
 ## Post-deploy checklist
 

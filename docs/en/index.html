@@ -30,7 +30,7 @@
   <meta name="twitter:image" content="https://alireza-haeri.ir/og-image.png">
   <meta name="twitter:image:alt" content="Alireza Haeri — .NET Backend Developer">
 
-  <meta name="theme-color" content="#f7f8fc" data-dynamic-theme>
+  <meta name="theme-color" content="#f4f2ec" data-dynamic-theme>
   <link rel="icon" href="/favicon.ico" sizes="32x32">
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
   <link rel="icon" href="/icon-48.png" type="image/png" sizes="48x48">
@@ -46,6 +46,12 @@
       const saved = localStorage.getItem("ah-theme");
       const dark = saved ? saved === "dark" : matchMedia("(prefers-color-scheme: dark)").matches;
       document.documentElement.dataset.theme = dark ? "dark" : "light";
+    } catch (_) {}
+    try {
+      const reduced = matchMedia("(prefers-reduced-motion: reduce)").matches;
+      if (!reduced && !sessionStorage.getItem("ah-loader-seen")) {
+        document.documentElement.classList.add("is-loading");
+      }
     } catch (_) {}
   </script>
   <script defer src="/assets/js/main.js"></script>
@@ -109,11 +115,22 @@
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to main content</a>
-  <div class="page-loader" aria-hidden="true"></div>
+  <div class="site-loader" data-site-loader role="status" aria-live="polite" aria-label="Loading the website">
+    <div class="loader-frame">
+      <div class="loader-top"><span>Portfolio / 2026</span><span>EN — 01</span></div>
+      <div class="loader-center">
+        <svg class="loader-mark" aria-hidden="true"><use href="#brand-logo"/></svg>
+        <div class="loader-name">Alireza Haeri</div>
+        <div class="loader-role">Backend developer · .NET</div>
+        <div class="loader-track" aria-hidden="true"><span></span></div>
+      </div>
+      <div class="loader-bottom"><span class="loader-status">Loading experience</span><span>Clean by design</span></div>
+    </div>
+  </div>
 
   <svg class="svg-sprite" width="0" height="0" aria-hidden="true">
     <symbol id="brand-logo" viewBox="0 0 64 64">
-      <rect width="64" height="64" rx="16" fill="currentColor"/>
+      <rect width="64" height="64" rx="10" fill="currentColor"/>
       <path fill="#fff" fill-rule="evenodd" d="M16.5 47.5 29.8 16h4.4l13.3 31.5h-7.4l-2.4-6.3H26.4l-2.5 6.3h-7.4Zm12-12.4h4.9L31 26.7l-2.5 8.4Z"/>
       <circle cx="50" cy="15" r="4" fill="#6EE7B7"/>
     </symbol>

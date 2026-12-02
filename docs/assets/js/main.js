@@ -4,17 +4,44 @@
   const root = document.documentElement;
   const isEnglish = root.lang === "en";
 
-  // The progress bar reflects the real page-load lifecycle and never blocks rendering.
-  const loader = document.querySelector(".page-loader");
-  const finishLoading = () => {
-    if (!loader || loader.classList.contains("is-complete")) return;
-    loader.classList.add("is-complete");
-    window.setTimeout(() => loader.remove(), 450);
+  // A short branded intro on the first page view of a session.
+  // It never waits longer than the real load event's safety timeout.
+  const loader = document.querySelector("[data-site-loader]");
+  let loaderFinished = false;
+
+  const revealSite = () => {
+    if (loaderFinished) return;
+    loaderFinished = true;
+    root.classList.add("is-ready");
+
+    if (loader && root.classList.contains("is-loading")) {
+      try {
+        sessionStorage.setItem("ah-loader-seen", "1");
+      } catch (_) {
+        // Storage is optional; the loader still closes normally.
+      }
+      loader.classList.add("is-leaving");
+      window.setTimeout(() => {
+        root.classList.remove("is-loading");
+        loader.remove();
+      }, 720);
+    } else {
+      root.classList.remove("is-loading");
+      if (loader) loader.remove();
+    }
   };
 
-  if (document.readyState === "complete") finishLoading();
-  else window.addEventListener("load", finishLoading, { once: true });
-  window.setTimeout(finishLoading, 5000);
+  if (root.classList.contains("is-loading") && loader) {
+    const pageLoaded = new Promise((resolve) => {
+      if (document.readyState === "complete") resolve();
+      else window.addEventListener("load", resolve, { once: true });
+    });
+    const minimumIntro = new Promise((resolve) => window.setTimeout(resolve, 950));
+    const safetyTimeout = new Promise((resolve) => window.setTimeout(resolve, 4000));
+    Promise.race([Promise.all([pageLoaded, minimumIntro]), safetyTimeout]).then(revealSite);
+  } else {
+    revealSite();
+  }
 
   // Header elevation
   const header = document.querySelector(".site-header");
@@ -38,7 +65,7 @@
       themeButton.setAttribute("title", label);
       themeButton.setAttribute("aria-pressed", String(dark));
     }
-    if (themeMeta) themeMeta.setAttribute("content", dark ? "#090e19" : "#f7f8fc");
+    if (themeMeta) themeMeta.setAttribute("content", dark ? "#20242b" : "#f4f2ec");
   };
 
   syncThemeUI();
