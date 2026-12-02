@@ -1,11 +1,11 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
   <defs>
     <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#3C8CA8"/>
-      <stop offset="1" stop-color="#3E9078"/>
+      <stop offset="0" stop-color="#0A93BE"/>
+      <stop offset="1" stop-color="#06A277"/>
     </linearGradient>
   </defs>
   <rect width="64" height="64" rx="16" fill="url(#g)"/>
   <path fill="#fff" fill-rule="evenodd" d="M16.5 47.5 29.8 16h4.4l13.3 31.5h-7.4l-2.4-6.3H26.4l-2.5 6.3h-7.4Zm12-12.4h4.9L31 26.7l-2.5 8.4Z"/>
-  <circle cx="50.5" cy="14.5" r="3.5" fill="#EAF6F2"/>
+  <circle cx="50.5" cy="14.5" r="3.5" fill="#EAFDF7"/>
 </svg>

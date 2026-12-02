@@ -71,7 +71,7 @@
       themeButton.setAttribute("title", label);
       themeButton.setAttribute("aria-pressed", String(dark));
     }
-    if (themeMeta) themeMeta.setAttribute("content", dark ? "#26343c" : "#f1f5f5");
+    if (themeMeta) themeMeta.setAttribute("content", dark ? "#123039" : "#f0fbfc");
   };
 
   syncThemeUI();
