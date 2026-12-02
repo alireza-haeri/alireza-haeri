@@ -15,6 +15,7 @@
     root.classList.add("is-ready");
 
     if (loader && root.classList.contains("is-loading")) {
+      loader.removeAttribute("aria-live");
       try {
         sessionStorage.setItem("ah-loader-seen", "1");
       } catch (_) {
@@ -23,8 +24,8 @@
       loader.classList.add("is-leaving");
       window.setTimeout(() => {
         root.classList.remove("is-loading");
-        loader.remove();
-      }, 720);
+        window.setTimeout(() => loader.remove(), 420);
+      }, 440);
     } else {
       root.classList.remove("is-loading");
       if (loader) loader.remove();
@@ -32,12 +33,17 @@
   };
 
   if (root.classList.contains("is-loading") && loader) {
+    loader.classList.add("is-skippable");
+    const skipButton = loader.querySelector("[data-loader-skip]");
+    if (skipButton) skipButton.addEventListener("click", revealSite);
+
     const pageLoaded = new Promise((resolve) => {
       if (document.readyState === "complete") resolve();
       else window.addEventListener("load", resolve, { once: true });
     });
-    const minimumIntro = new Promise((resolve) => window.setTimeout(resolve, 950));
-    const safetyTimeout = new Promise((resolve) => window.setTimeout(resolve, 4000));
+    // Keep the entrance short: it never holds the page back beyond the real load.
+    const minimumIntro = new Promise((resolve) => window.setTimeout(resolve, 720));
+    const safetyTimeout = new Promise((resolve) => window.setTimeout(resolve, 3500));
     Promise.race([Promise.all([pageLoaded, minimumIntro]), safetyTimeout]).then(revealSite);
   } else {
     revealSite();
@@ -65,7 +71,7 @@
       themeButton.setAttribute("title", label);
       themeButton.setAttribute("aria-pressed", String(dark));
     }
-    if (themeMeta) themeMeta.setAttribute("content", dark ? "#20242b" : "#f4f2ec");
+    if (themeMeta) themeMeta.setAttribute("content", dark ? "#26343c" : "#f1f5f5");
   };
 
   syncThemeUI();
