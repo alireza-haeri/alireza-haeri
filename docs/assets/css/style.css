@@ -2134,6 +2134,7 @@ html[dir="rtl"] .contact-card .button svg {
 /* contact side panel: who you're writing to, not a floating logo */
 .contact-aside {
   display: grid;
+  align-content: center;
   width: 268px;
   gap: 14px;
   padding: 22px;
@@ -2183,24 +2184,7 @@ html[dir="rtl"] .contact-card .button svg {
   direction: ltr;
 }
 
-.contact-aside-note {
-  display: flex;
-  align-items: center;
-  gap: 9px;
-  margin: 0;
-  padding: 13px 0 0;
-  border-top: 1px solid color-mix(in srgb, #ffffff 12%, transparent);
-  color: #c3d8dc;
-  font-size: 11.5px;
-  line-height: 1.6;
-}
 
-.contact-aside-note .live-dot {
-  width: 6px;
-  height: 6px;
-  background: #48e0a4;
-  box-shadow: 0 0 0 3px color-mix(in srgb, #48e0a4 18%, transparent);
-}
 
 html[dir="rtl"] .contact-aside-head small {
   direction: ltr;
