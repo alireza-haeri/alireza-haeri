@@ -23,9 +23,5 @@
     <xhtml:link rel="alternate" hreflang="fa-IR" href="https://alireza-haeri.ir/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://alireza-haeri.ir/en/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://alireza-haeri.ir/"/>
-    <image:image>
-      <image:loc>https://alireza-haeri.ir/en/og-image.png</image:loc>
-      <image:title>Alireza Haeri — .NET Backend Developer</image:title>
-    </image:image>
   </url>
 </urlset>
