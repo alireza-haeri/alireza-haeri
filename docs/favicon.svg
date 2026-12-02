@@ -1,1 +1,11 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64"><rect width="64" height="64" rx="14.08" fill="#1E5ADB"/><g fill="#F6F2E9"><path transform="translate(14.70 42.9792) scale(0.030080 -0.030080)" d="M25 0 204 730H394L575 0H422L387 165H213L178 0ZM238 285H361L326 461Q319 499 311.5 536.5Q304 574 300 595Q296 574 289.5 537.0Q283 500 275 462Z"/><path transform="translate(33.99 42.9792) scale(0.030080 -0.030080)" d="M66 0V730H216V446H384V730H534V0H384V311H216V0Z"/></g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <defs>
+    <linearGradient id="bg" x1="8" y1="4" x2="58" y2="62" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#635BFF"/>
+      <stop offset="1" stop-color="#3730A3"/>
+    </linearGradient>
+  </defs>
+  <rect width="64" height="64" rx="16" fill="url(#bg)"/>
+  <path fill="#fff" fill-rule="evenodd" d="M16.5 47.5 29.8 16h4.4l13.3 31.5h-7.4l-2.4-6.3H26.4l-2.5 6.3h-7.4Zm12-12.4h4.9L31 26.7l-2.5 8.4Z"/>
+  <circle cx="50" cy="15" r="4" fill="#6EE7B7"/>
+</svg>

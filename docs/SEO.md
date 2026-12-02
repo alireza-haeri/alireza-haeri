@@ -1,36 +1,55 @@
-# SEO & Indexing — alireza-haeri.ir
+# SEO, performance & publishing notes — alireza-haeri.ir
 
-Notes for crawling/indexing the portfolio page. **The profile `README.md` is intentionally left untouched** — this file holds everything SEO-related instead.
+## Publishing layout
 
-## Files served at the domain root
+The website is published from this `docs/` directory. In GitHub Pages, select **Deploy from a branch**, then `main` and `/docs`.
 
-| File | Purpose |
-| --- | --- |
-| `index.html` | page + `<head>` meta + JSON-LD structured data |
-| `robots.txt` | allows all crawlers, points to the sitemap |
-| `sitemap.xml` | single-URL sitemap with `fa-IR` / `x-default` alternates |
-| `site.webmanifest` | PWA manifest (name, icons, theme color) |
-| `favicon.svg` · `favicon.ico` · `icon-96/192/512.png` · `apple-touch-icon.png` | site icons (Google results, iOS, Android) |
-| `og-image.png` | 1200×630 social share card (Open Graph + Twitter) |
-| `CNAME` | custom domain |
+`README.md` in the repository root is intentionally kept as the GitHub profile README.
 
-## In the `<head>`
+## Languages
 
-- `title`, `description`, `author`, `robots` (`index, follow, max-image-preview:large, max-snippet:-1`)
-- `canonical` + `hreflang` (`fa-IR`, `x-default`)
-- Open Graph (`og:*`, including `og:image` 1200×630) and Twitter (`summary_large_image`)
-- `theme-color` for light/dark, `rel="me"` identity links, `rel="manifest"`, `rel="sitemap"`
-- `preconnect` / `dns-prefetch` hints for the font CDN, GitHub avatars and the GitHub stars API
+- Persian (default): `https://alireza-haeri.ir/`
+- English: `https://alireza-haeri.ir/en/`
 
-## Structured data (JSON-LD `@graph`)
+Each version has its own canonical URL, localized metadata and crawlable content. Both HTML files and `sitemap.xml` contain matching `fa-IR`, `en` and `x-default` alternates.
 
-`Person` · `WebSite` · `ProfilePage` (with `primaryImageOfPage`) · two `ItemList`s — one for the open-source projects (`SoftwareSourceCode`), one for the Persian learning resources (`LearningResource`, `Course`).
+## Search metadata
 
-Validate with the [Rich Results Test](https://search.google.com/test/rich-results) or [Schema Markup Validator](https://validator.schema.org/).
+The page includes:
 
-## Checklist to get indexed
+- localized `title` and `description`
+- canonical and `hreflang` links
+- Open Graph and Twitter large-image cards
+- `Person`, `WebSite`, `ProfilePage` and project structured data
+- a two-URL sitemap and a permissive `robots.txt`
 
-1. **Google Search Console** — add the `https://alireza-haeri.ir` property, verify with a DNS TXT record (simplest for a custom domain), then *Sitemaps → submit* `https://alireza-haeri.ir/sitemap.xml` and use *URL Inspection → Request Indexing* once.
-2. **Bing Webmaster Tools** — import the property from Search Console, submit the same sitemap.
-3. **Social preview** — after a deploy, check <https://www.opengraph.xyz/> or the [Facebook Sharing Debugger](https://developers.facebook.com/tools/debug/) to confirm `og-image.png` renders.
-4. **Keep dates fresh** — bump `<lastmod>` in `sitemap.xml` and `dateModified` in the JSON-LD when the page changes materially.
+Google can rewrite titles/descriptions or choose its own favicon. Changes are not guaranteed to appear immediately. After deployment, use Google Search Console to inspect both URLs and request indexing if needed.
+
+## Icons and social image
+
+- `favicon.svg` and `favicon.ico` (16/32/48)
+- `icon-48.png`, `icon-96.png`, `icon-192.png`, `icon-512.png`
+- `apple-touch-icon.png` (180×180)
+- `og-image.png` (1200×630)
+
+Keep favicon URLs stable so search engines can recrawl them.
+
+## Runtime dependencies
+
+The site has **no third-party runtime requests**:
+
+- Vazirmatn variable WOFF2 fonts are self-hosted in `assets/fonts/`.
+- No CSS/JS framework or CDN is used.
+- The avatar/logo and project illustrations are local SVG/CSS.
+- No GitHub API call blocks or delays rendering.
+
+The small loading bar at the top reflects the actual browser load event and never prevents access to content.
+
+## Post-deploy checklist
+
+1. Set GitHub Pages to `main` / `/docs`.
+2. Verify both language URLs, canonical tags and the language switch.
+3. Submit `https://alireza-haeri.ir/sitemap.xml` in Search Console.
+4. Test structured data and the social card.
+5. Run Lighthouse/PageSpeed on mobile and desktop.
+6. Update `lastmod` and `dateModified` only when content changes materially.

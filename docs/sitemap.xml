@@ -3,10 +3,20 @@
         xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://alireza-haeri.ir/</loc>
-    <lastmod>2026-10-07</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>1.0</priority>
     <xhtml:link rel="alternate" hreflang="fa-IR" href="https://alireza-haeri.ir/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://alireza-haeri.ir/en/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://alireza-haeri.ir/"/>
+  </url>
+  <url>
+    <loc>https://alireza-haeri.ir/en/</loc>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="fa-IR" href="https://alireza-haeri.ir/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://alireza-haeri.ir/en/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://alireza-haeri.ir/"/>
   </url>
 </urlset>
