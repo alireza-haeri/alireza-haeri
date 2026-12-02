@@ -1201,6 +1201,263 @@ html[data-theme="dark"] .identity-node {
   background: rgba(50, 116, 159, 0.24);
 }
 
+/* ── Product (SaaS) illustrations ───────────────────────────── */
+.payslip-visual,
+.centers-visual {
+  background:
+    radial-gradient(circle at 18% 14%, rgba(5, 114, 155, 0.13), transparent 60%),
+    linear-gradient(150deg, #dff0f7, #def4ea 78%);
+}
+
+html[data-theme="dark"] .payslip-visual,
+html[data-theme="dark"] .centers-visual {
+  background:
+    radial-gradient(circle at 18% 14%, rgba(69, 214, 240, 0.16), transparent 60%),
+    linear-gradient(150deg, #1b4450, #1b4a3f 78%);
+}
+
+.payslip {
+  width: min(330px, 82%);
+  padding: 16px 17px 14px;
+  border: 1px solid color-mix(in srgb, var(--accent) 16%, var(--line));
+  border-radius: 16px;
+  background: color-mix(in srgb, var(--surface) 94%, transparent);
+  box-shadow: 0 20px 44px -30px rgba(10, 60, 78, 0.5);
+  direction: ltr;
+  text-align: left;
+}
+
+.payslip-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  padding-bottom: 9px;
+  border-bottom: 1px dashed color-mix(in srgb, var(--line-strong) 70%, transparent);
+}
+
+.payslip-head span {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  color: var(--text);
+  font-family: ui-monospace, SFMono-Regular, Consolas, monospace;
+  font-size: 10px;
+  font-weight: 700;
+}
+
+.payslip-head i {
+  width: 18px;
+  height: 18px;
+  border-radius: 6px;
+  background: var(--accent);
+}
+
+.payslip-head b {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 2px 8px;
+  border-radius: 999px;
+  background: var(--success-soft);
+  color: var(--success);
+  font-size: 8px;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+
+.payslip-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 7px 0;
+  font-size: 9px;
+}
+
+.payslip-row span {
+  color: var(--muted);
+  font-family: ui-monospace, SFMono-Regular, Consolas, monospace;
+}
+
+.payslip-row b {
+  color: var(--text);
+  font-family: ui-monospace, SFMono-Regular, Consolas, monospace;
+  font-size: 9.5px;
+  font-weight: 600;
+}
+
+.payslip-row.is-deduction b {
+  color: color-mix(in srgb, var(--accent) 72%, var(--text));
+}
+
+.payslip-row.is-deduction b::before {
+  content: "−";
+  margin-inline-end: 1px;
+  opacity: 0.6;
+}
+
+.payslip-total {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-top: 7px;
+  padding-top: 10px;
+  border-top: 1px solid color-mix(in srgb, var(--line-strong) 60%, transparent);
+}
+
+.payslip-total span {
+  color: var(--muted);
+  font-family: ui-monospace, SFMono-Regular, Consolas, monospace;
+  font-size: 8px;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+
+.payslip-total b {
+  color: var(--accent);
+  font-family: ui-monospace, SFMono-Regular, Consolas, monospace;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.payslip-bar {
+  display: flex;
+  height: 4px;
+  margin-top: 11px;
+  overflow: hidden;
+  border-radius: 999px;
+  background: color-mix(in srgb, var(--line) 80%, transparent);
+}
+
+.payslip-bar i {
+  display: block;
+  height: 100%;
+}
+
+.payslip-bar i:first-child { width: 63%; background: var(--accent); }
+.payslip-bar i:last-child { width: 37%; background: var(--success); }
+
+/* lift the product panels off the dark backing */
+html[data-theme="dark"] .payslip,
+html[data-theme="dark"] .centers-row {
+  border-color: color-mix(in srgb, var(--accent) 22%, var(--line));
+  background: color-mix(in srgb, var(--surface) 82%, var(--accent-soft));
+}
+
+html[data-theme="dark"] .centers-map {
+  border-color: color-mix(in srgb, var(--success) 30%, var(--line));
+  background:
+    linear-gradient(color-mix(in srgb, var(--success) 14%, transparent) 1px, transparent 1px) 0 0 / 22px 22px,
+    linear-gradient(90deg, color-mix(in srgb, var(--success) 14%, transparent) 1px, transparent 1px) 0 0 / 22px 22px,
+    color-mix(in srgb, var(--surface) 78%, var(--accent-soft));
+}
+
+html[data-theme="dark"] .centers-map::after {
+  border-color: color-mix(in srgb, var(--accent) 55%, transparent);
+}
+
+html[data-theme="dark"] .centers-pin {
+  background: #0e2a33;
+  box-shadow: 0 4px 12px -3px rgba(0, 0, 0, 0.5);
+}
+
+html[data-theme="dark"] .centers-row span {
+  background: color-mix(in srgb, var(--muted) 40%, transparent);
+}
+
+html[data-theme="dark"] .centers-row b {
+  background: color-mix(in srgb, var(--accent) 50%, transparent);
+}
+
+html[data-theme="dark"] .payslip-head b {
+  background: color-mix(in srgb, var(--success) 18%, transparent);
+}
+
+/* centres / map illustration */
+.centers {
+  display: grid;
+  width: min(360px, 86%);
+  gap: 9px;
+}
+
+.centers-map {
+  position: relative;
+  height: 96px;
+  overflow: hidden;
+  border: 1px solid color-mix(in srgb, var(--success) 24%, var(--line));
+  border-radius: 14px;
+  background:
+    linear-gradient(color-mix(in srgb, var(--success) 8%, transparent) 1px, transparent 1px) 0 0 / 22px 22px,
+    linear-gradient(90deg, color-mix(in srgb, var(--success) 8%, transparent) 1px, transparent 1px) 0 0 / 22px 22px,
+    color-mix(in srgb, var(--surface) 88%, transparent);
+}
+
+.centers-map::after {
+  position: absolute;
+  inset: 26% 12% 34% 24%;
+  border: 2px dashed color-mix(in srgb, var(--accent) 32%, transparent);
+  border-radius: 999px;
+  content: "";
+  transform: rotate(-6deg);
+}
+
+.centers-pin {
+  position: absolute;
+  width: 11px;
+  height: 11px;
+  border-radius: 50%;
+  background: var(--surface);
+  border: 3px solid var(--accent);
+  box-shadow: 0 4px 10px -4px rgba(10, 60, 78, 0.55);
+}
+
+.centers-pin:nth-child(1) { inset-block-start: 22%; inset-inline-start: 24%; }
+.centers-pin:nth-child(2) { inset-block-start: 46%; inset-inline-start: 52%; border-color: var(--success); }
+.centers-pin:nth-child(3) { inset-block-start: 30%; inset-inline-start: 74%; }
+.centers-pin:nth-child(4) { inset-block-start: 66%; inset-inline-start: 32%; border-color: var(--success); }
+
+.centers-row {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  padding: 8px 10px;
+  border: 1px solid color-mix(in srgb, var(--accent) 14%, var(--line));
+  border-radius: 11px;
+  background: color-mix(in srgb, var(--surface) 88%, transparent);
+  box-shadow: 0 10px 24px -22px rgba(10, 60, 78, 0.5);
+}
+
+.centers-row i {
+  flex-shrink: 0;
+  width: 22px;
+  height: 22px;
+  border-radius: 7px;
+  background: var(--success-soft);
+  border: 1px solid color-mix(in srgb, var(--success) 26%, transparent);
+}
+
+.centers-row span {
+  flex: 1;
+  height: 5px;
+  border-radius: 999px;
+  background: color-mix(in srgb, var(--muted) 26%, transparent);
+}
+
+.centers-row span.short {
+  max-width: 42%;
+}
+
+.centers-row b {
+  flex-shrink: 0;
+  width: 34px;
+  height: 6px;
+  border-radius: 999px;
+  background: color-mix(in srgb, var(--accent) 34%, transparent);
+}
+
 /* Skills */
 .skills-grid {
   display: grid;
@@ -1589,6 +1846,13 @@ html[dir="rtl"] .resource-arrow svg {
   .footer-inner { flex-direction: column; text-align: center; }
 }
 
+@media (max-width: 420px) {
+  .payslip { width: 94%; padding: 12px 13px 11px; }
+  .payslip-row { font-size: 8px; }
+  .payslip-total b { font-size: 10.5px; }
+  .centers { width: 94%; }
+}
+
 @media (max-width: 520px) {
   .container { width: min(var(--container), calc(100% - 28px)); }
   .hero { padding: 48px 0 56px; }
@@ -1796,6 +2060,20 @@ html[data-theme="dark"] .project-visual {
   background:
     radial-gradient(circle at 22% 18%, rgba(5, 114, 155, 0.14), transparent 62%),
     linear-gradient(150deg, #dff0f6, #dff4ea 74%);
+}
+
+.project-visual.payslip-visual,
+.project-visual.centers-visual {
+  background:
+    radial-gradient(circle at 18% 14%, rgba(5, 114, 155, 0.14), transparent 60%),
+    linear-gradient(150deg, #dff0f7, #def4ea 78%);
+}
+
+html[data-theme="dark"] .project-visual.payslip-visual,
+html[data-theme="dark"] .project-visual.centers-visual {
+  background:
+    radial-gradient(circle at 18% 14%, rgba(69, 214, 240, 0.18), transparent 60%),
+    linear-gradient(150deg, #1b4450, #1b4a3f 78%);
 }
 
 html[data-theme="dark"] .project-visual {

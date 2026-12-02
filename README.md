@@ -59,6 +59,37 @@ xUnit · FluentAssertions · NSubstitute · WebApplicationFactory
       </td>
     </tr>
     <tr>
+      <td align="center">🧾</td>
+      <td align="center">
+        <a href="https://ojratyar.ir"><strong>Ojrat Yar</strong></a>
+      </td>
+      <td>
+        An online payroll platform for labour law: employee records, dated salary decrees, attendance, 7% insurance, progressive tax and bulk payslip generation via Excel — with versioned legal values so past payslips never change.
+        <br/>
+        🌐 <a href="https://ojratyar.ir">ojratyar.ir</a> · 🚀 <strong>Live product</strong>
+        <br/><br/>
+        <img src="https://img.shields.io/badge/.NET-512BD4?style=flat-square&logo=dotnet&logoColor=white"/>
+        <img src="https://img.shields.io/badge/Payroll_Engine-0A7B8E?style=flat-square"/>
+        <img src="https://img.shields.io/badge/Excel_Import-217346?style=flat-square&logo=microsoftexcel&logoColor=white"/>
+        <img src="https://img.shields.io/badge/OTP_Auth-333?style=flat-square"/>
+      </td>
+    </tr>
+    <tr>
+      <td align="center">🕌</td>
+      <td align="center">
+        <a href="https://serathoda.ir"><strong>Serat Al-Hoda</strong></a>
+      </td>
+      <td>
+        A directory and management platform for Quran learning centres: searchable and map-based discovery by province and city, public profiles for centres, and a dashboard for classes and students.
+        <br/>
+        🌐 <a href="https://serathoda.ir">serathoda.ir</a> · 🚀 <strong>Live product</strong>
+        <br/><br/>
+        <img src="https://img.shields.io/badge/ASP.NET_Core-5C2D91?style=flat-square&logo=dotnet&logoColor=white"/>
+        <img src="https://img.shields.io/badge/Geo_Search-0A7B8E?style=flat-square"/>
+        <img src="https://img.shields.io/badge/Dashboard-333?style=flat-square"/>
+      </td>
+    </tr>
+    <tr>
       <td align="center">🔍</td>
       <td align="center">
         <a href="https://github.com/alireza-haeri/Searchify"><strong>Searchify</strong></a>
