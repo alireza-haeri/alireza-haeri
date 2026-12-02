@@ -993,6 +993,10 @@ html[data-theme="dark"] .project-card.shipped .project-status.green {
   font-size: 21px;
 }
 
+html[lang="fa"] .projects-live .project-content h3 {
+  font-size: 20px;
+}
+
 .projects-live .project-content > p {
   font-size: 12.5px;
   line-height: 1.95;
@@ -1112,6 +1116,16 @@ html[data-theme="dark"] .project-visual {
   letter-spacing: -0.04em;
   line-height: 1.4;
   direction: ltr;
+}
+
+/* Persian titles read in context, not in Latin letter-spacing */
+html[lang="fa"] .project-content h3 {
+  font-family: "Vazirmatn", Tahoma, system-ui, sans-serif;
+  font-size: 23px;
+  font-weight: 800;
+  letter-spacing: -0.01em;
+  line-height: 1.5;
+  direction: rtl;
 }
 
 .project-content > p {

@@ -33,10 +33,10 @@ Real systems running on their own domains and servers, used by real people every
     <tr>
       <td align="center">🧾</td>
       <td align="center">
-        <a href="https://ojratyar.ir"><strong>Ojrat Yar</strong></a>
+        <a href="https://ojratyar.ir"><strong>Ojrat Yar</strong></a> <sub>اجرت یار</sub>
       </td>
       <td>
-        An online payroll platform for labour law: employee records, dated salary decrees, attendance, 7% insurance, progressive tax and bulk payslip creation via Excel — with versioned legal values so past payslips never change.
+        A labour-payroll and contract-billing platform: company → workshop → personnel structure, a salary decree per employee, and monthly payslips built from that month's decree. Labour law keeps changing, so the rules are fully dynamic — each workshop can even customise its own.
         <br/>
         🌐 <a href="https://ojratyar.ir">ojratyar.ir</a> · 🚀 <strong>Live</strong>
         <br/><br/>
@@ -49,10 +49,10 @@ Real systems running on their own domains and servers, used by real people every
     <tr>
       <td align="center">🕌</td>
       <td align="center">
-        <a href="https://serathoda.ir"><strong>Serat Al-Hoda</strong></a>
+        <a href="https://serathoda.ir"><strong>Serat Al-Hoda</strong></a> <sub>صراط الهدی</sub>
       </td>
       <td>
-        A directory and management platform for Quran learning centres: searchable and map-based discovery by province and city, public profiles for centres, and a dashboard for classes and students.
+        A platform for Quran learning centres nationwide: term enrolment, attendance, class grouping, assessment and smart leveling, plus AI-generated recommendation letters for students.
         <br/>
         🌐 <a href="https://serathoda.ir">serathoda.ir</a> · 🚀 <strong>Live</strong>
         <br/><br/>
@@ -64,10 +64,10 @@ Real systems running on their own domains and servers, used by real people every
     <tr>
       <td align="center">💊</td>
       <td align="center">
-        <a href="https://github.com/alireza-haeri"><strong>Rahgir Daroo</strong></a>
+        <a href="https://github.com/alireza-haeri"><strong>Rahgir Daroo</strong></a> <sub>رهگیر دارو</sub>
       </td>
       <td>
-        Medicine tracking-code lookup for Fatemeh Al-Zahra Hospital (Mehriz): pharmacy staff search a tracking code and find the right medicine in seconds. Deployed on the hospital's own server.
+        Medicine tracking-code system for Fatemeh Al-Zahra Hospital's pharmacy: many staff search and record codes concurrently from one system instead of queueing over a shared file. Runs on the hospital's own server.
         <br/>
         🏥 <strong>On-premise · hospital network</strong>
         <br/><br/>
